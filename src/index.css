@@ -1,0 +1,60 @@
+:root {
+  --paper: #eef0f2;
+  --paper-raised: #f8f9fa;
+  --ink: #1b2747;
+  --ink-soft: #66708a;
+  --rule: #d3d8e0;
+  --brass: #b08427;
+  --brass-ink: #6e5112;
+  --rosewood: #3b2219;
+  --pearl: #ede6d6;
+  --nickel: #b9bec7;
+  --focus: #2f6fdb;
+
+  --font: 'Archivo', system-ui, sans-serif;
+
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--paper);
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+a {
+  color: inherit;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
